@@ -9,5 +9,5 @@ https://github.com/headwirecom/percli/releases/download/0.0.1/admin.sling.ui.app
 https://github.com/headwirecom/percli/releases/download/0.0.1/admin.ui.materialize-1.0-SNAPSHOT.zip
 https://github.com/headwirecom/percli/releases/download/0.0.1/admin.ui.apps-1.0-SNAPSHOT.zip
 https://github.com/headwirecom/percli/releases/download/0.0.1/example-vue.ui.apps-1.0-SNAPSHOT.zip
-https://github.com/headwirecom/percli/releases/download/0.0.1/themeclean.ui.apps-1.0-SNAPSHOT.zip
+https://github.com/headwirecom/percli/releases/download/0.0.1/themeclean-ui.apps-1.0-SNAPSHOT.zip
 https://github.com/headwirecom/percli/releases/download/0.0.1/themecleanflex.ui.apps-1.0-SNAPSHOT.zip
